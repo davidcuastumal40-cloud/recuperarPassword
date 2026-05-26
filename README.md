@@ -1,2 +1,1 @@
-# recuperarPassword
-proyecto recuperar contraseña
+# RecuperarPassword
